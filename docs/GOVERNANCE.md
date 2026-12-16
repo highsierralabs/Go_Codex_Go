@@ -15,8 +15,8 @@ it leaves open and anything this repository adds.
 | Tag scheme | `go-codex-go-vX.Y.Z`, annotated |
 | Line endings | LF-normalized (`* text=auto eol=lf`) |
 | Gate command | `node --test` |
-| Who pushes, and when | Only when the owner asks. `origin` is a private GitHub repository, https://github.com/highsierralabs/Go_Codex_Go |
-| A push publishes | No: the remote is private. If it is made public, this becomes yes and `publishes=true` goes in `.githooks/governance.conf` |
+| Who pushes, and when | Only on the owner's request, after checks pass, to https://github.com/highsierralabs/Go_Codex_Go |
+| A push publishes | Yes. Public safety scanning is enabled. |
 | Gate-then-amend | Off |
 | Parallel work | Shared tree |
 

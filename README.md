@@ -7,6 +7,18 @@ In Codex, invoke the skill explicitly or resume a build by folder name.
     $go-codex-go a quilt pattern designer that runs in the browser, with a printable cutting list
     $go-codex-go resume Quilt_Designer
 
+## Built with Go, Codex, go
+
+Both projects include a 90-second film, an editable Blender scene and a record of how the build was verified.
+
+### [Cyberpunk Apartments · Night Rain at Koi House](https://github.com/highsierralabs/Cyberpunk_apartments)
+
+[![A pink holographic koi above a warm café and teal apartment stairs on a rainy corner](docs/screenshots/koi-house.jpg)](https://github.com/highsierralabs/Cyberpunk_apartments)
+
+### [Cyberpunk Alleyway Market · Mercury Lane](https://github.com/highsierralabs/Cyberpunk_alleyway_market)
+
+[![A luminous moth marks the entrance to a night market stretching toward a violet club](docs/screenshots/mercury-lane.jpg)](https://github.com/highsierralabs/Cyberpunk_alleyway_market)
+
 ## Requirements
 
 Use Node.js 24, Git, sh and the [Git governance kit](https://github.com/highsierralabs/Git_Governance). Claude reviews require a signed-in Claude Code CLI.
@@ -47,3 +59,7 @@ restrictions in the Codex local notes. The automated tests use simulated CLI res
 ## Development
 
 Run `node --test` from the repository root to check usage accounting, reviewer integration, plan ownership and evidence handling.
+
+## License
+
+[MIT](LICENSE).
